@@ -1,0 +1,10 @@
+# Build / dependency artifacts
+node_modules/
+*.vsix
+
+# Test runner
+.vscode-test/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db

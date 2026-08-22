@@ -1,0 +1,9 @@
+# VS Code extension packaging ignore rules
+.vscode/**
+.vscode-test/**
+**/*.map
+**/*.tsbuildinfo
+node_modules/**
+scripts/**
+.gitignore
+**/.DS_Store

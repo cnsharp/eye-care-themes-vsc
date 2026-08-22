@@ -1,0 +1,63 @@
+{
+  "name": "cnsharp-eye-care-themes",
+  "displayName": "CnSharp Eye Care Themes",
+  "description": "Soft, low-glare light color themes for VS Code — gentle tints (绿豆沙绿等柔和护眼色调) that reduce glare for comfortable daytime coding.",
+  "version": "1.0.0",
+  "publisher": "cnsharp",
+  "license": "MIT",
+  "icon": "icon.png",
+  "pricing": "Free",
+  "galleryBanner": {
+    "color": "#C7EDCC",
+    "theme": "light"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "eye care",
+    "护眼",
+    "color theme",
+    "light theme",
+    "soft background",
+    "low glare",
+    "绿豆沙"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cnsharp/eye-care-themes-vsc"
+  },
+  "homepage": "https://github.com/cnsharp/eye-care-themes-vsc",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Eye Care Light Green",
+        "uiTheme": "vs",
+        "path": "./themes/eye-care-green.json"
+      },
+      {
+        "label": "Eye Care Almond Yellow",
+        "uiTheme": "vs",
+        "path": "./themes/eye-care-yellow.json"
+      },
+      {
+        "label": "Eye Care Pink Sand",
+        "uiTheme": "vs",
+        "path": "./themes/eye-care-pink.json"
+      },
+      {
+        "label": "Eye Care Sky Blue",
+        "uiTheme": "vs",
+        "path": "./themes/eye-care-blue.json"
+      },
+      {
+        "label": "Eye Care Lavender",
+        "uiTheme": "vs",
+        "path": "./themes/eye-care-lavender.json"
+      }
+    ]
+  }
+}
